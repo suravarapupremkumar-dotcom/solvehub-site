@@ -1,0 +1,7 @@
+{
+  "name": "SolveHub",
+  "description": "A universal problem-solving platform with AI assistance, expert consultations, and gamification.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
